@@ -1,0 +1,10 @@
+Metadata-Version: 2.4
+Name: aa-affinity
+Version: 0.1.0
+Summary: Antibody–Antigen Binding Affinity Predictor (Two-PDB UX, LightDock Docking)
+Author: Local Project
+License: MIT
+Requires-Python: >=3.11
+Description-Content-Type: text/markdown
+License-File: LICENSE
+Dynamic: license-file

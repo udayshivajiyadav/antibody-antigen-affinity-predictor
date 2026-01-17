@@ -1,0 +1,32 @@
+app:
+  remove_hetero: true
+  remove_waters: true
+
+docking:
+  n_poses: 100
+  top_k: 5
+  random_seed: 1337
+  # LightDock steps vary by version; kept for reporting and best-effort CLI wiring
+  steps: 200
+
+features:
+  contact_cutoff_A: 10.0
+
+proxy:
+  # Fallback mapping:
+  # score = sum(exp(-d/decay)) over CA-CA contacts within cutoff (larger => stronger interface)
+  # pred_log10KD = clamp(proxy_a - proxy_b * score)
+  decay_A: 2.0
+  proxy_a: -6.0
+  proxy_b: 0.25
+  clamp_min_log10KD: -14.0
+  clamp_max_log10KD: 2.0
+
+model:
+  # Optional checkpoint (not included). If missing, app uses fallback proxy.
+  checkpoint_path: "models/affinity_model.pt"
+
+repro:
+  runs_dir: "runs"
+  cache_dir: "cache"
+  fixed_seed_default: 1337

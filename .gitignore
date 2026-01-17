@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Environments
+.venv/
+.env/
+conda-env/
+*.conda
+
+# Streamlit
+.streamlit/
+
+# Joblib / caches
+.joblib_cache/
+joblib_cache/
+.cache/
+cache/
+
+# LightDock / runs
+runs/
+lightdock/
+swarm_*/
+
+# OS
+.DS_Store
+
+# Logs
+*.log
